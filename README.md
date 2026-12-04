@@ -11,6 +11,7 @@ Dosen: Ferdian Bangkit Wijaya, S.Stat., M.Si.
 - Bintang Abdullah R 3337260099
 - Rafi Chairul Muzakki 3337260134
 - Moch Luthfi Febriansyah 3337260147
+- Asyraf Azka Fakhrurrazi 3337260066
 
 ## Metode
 Uji validitas dan reliabilitas, regresi linear berganda, uji asumsi klasik, dan leave-one-out cross-validation.

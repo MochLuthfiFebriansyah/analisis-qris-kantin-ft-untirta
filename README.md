@@ -17,7 +17,10 @@ Dosen: Ferdian Bangkit Wijaya, S.Stat., M.Si.
 Uji validitas dan reliabilitas, regresi linear berganda, uji asumsi klasik, dan leave-one-out cross-validation.
 
 ## Hasil Utama (n = 59)
-
+- Model signifikan: F(3, 55) = 58,2; p < 0,001; R² = 0,760
+- Hanya X3 (keamanan) yang berpengaruh signifikan (B = 0,75; p < 0,001)
+- Normalitas dan homoskedastisitas tidak terpenuhi
+- RMSE (leave-one-out) = 0,51
 
 ## Isi Repository
 - Kuesioner penelitian
